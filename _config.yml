@@ -3,5 +3,4 @@ plugins:
   - jekyll-remote-theme
 
 title: Daniel Pow
-description: I am a developer currently in the Western Europe, just started the journey on coding, trying to make open-source daliy applications for Android.
 show_downloads: false
