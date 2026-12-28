@@ -48,7 +48,7 @@ Report issues on GitHub Issues.
 
 Copyright (C) 2026 Daniel-Pow
 
-This project is licensed under the GNU Affero General Public License, version 3 or (at your option) any later version (`AGPL-3.0-or-later`). It comes without any warranty. See [LICENSE](LICENSE).
+This project is licensed under the GNU Affero General Public License, version 3 or (at your option) any later version (`AGPL-3.0-or-later`). It comes without any warranty. See [LICENSE](../LICENSE).
 
 
 ## Development & Credits
