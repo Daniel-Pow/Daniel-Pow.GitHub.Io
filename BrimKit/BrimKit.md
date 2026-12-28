@@ -1,3 +1,6 @@
+---
+layout: default
+---
 # BrimKit
 
 All-in-one Music Tools for Android.
