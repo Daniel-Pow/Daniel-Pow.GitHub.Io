@@ -22,15 +22,7 @@ Report Issues on GitHub Issues.
 
 
 
-# Contact, Licence, Additional Policy Details:
-
-## Contact : 
-
-
-You can report issues with GitHub Issues in my GitHub repository(s).
-
-
-Press [here](https://github.com/Daniel-Pow) to go to my GitHub page.
+## Licence, Additional Policy Details:
 
 
 
