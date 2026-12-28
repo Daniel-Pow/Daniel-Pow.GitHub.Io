@@ -20,7 +20,7 @@ Since I just started my journey on coding, there're very less projects currently
 
 BrimKit is an all-in-one Music Tool application for Android, with no advertising, IAP, completely free to use, licence under AGPL-3.0-or-later.
 
-[More Information →](https://github.com/daniel-pow/BrimKit)
+[More Information →](https://daniel-pow.github.io/BrimKit)
 
 
 Contact : 
