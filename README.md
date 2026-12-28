@@ -29,7 +29,7 @@ Report Issues on GitHub Issues.
 ## Licence
 
 Copyright © 2026 Daniel Pow
-Licensed under the [GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later), see LICENCE](LICENCE). It comes with NO WARRANTY.
+Licensed under the [GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later), see LICENSE](LICENSE). It comes with NO WARRANTY.
 
 
 
